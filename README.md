@@ -66,7 +66,7 @@ The laboratory will initially operate offline using an isolated internal network
 | 00 | [Repository security](docs/00-repository-security.md) | In progress |
 | 01 | [Environment setup](docs/01-environment-setup.md) | VM created; installation pending |
 | 02 | [Network configuration](docs/02-network-configuration.md) | Virtual adapters configured; runtime validation pending |
-| 03 | [VirtualBox hardening](docs/03-virtualbox-hardening.md) | In progress |
+| 03 | [VirtualBox hardening](docs/03-virtualbox-hardening.md) | 5/5 settings reviewed. Saved settings and runtime isolation still to verify. |
 
 Further documentation will be added as each stage is performed and validated. Sensitive artifacts must be reviewed before publication; `.gitignore` is a safeguard, not a guarantee.
 
@@ -82,6 +82,7 @@ Further documentation will be added as each stage is performed and validated. Se
 - [x] Create GitHub repository.
 - [x] Install Oracle VirtualBox.
 - [x] Create pfSense virtual machine.
+- [x] Review all five VirtualBox hardening settings.
 - [ ] Install and configure pfSense.
 - [ ] Configure the internal network.
 - [ ] Create a Linux client virtual machine.
