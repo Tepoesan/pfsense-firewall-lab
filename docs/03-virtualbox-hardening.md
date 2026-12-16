@@ -9,8 +9,8 @@ Reduce unnecessary host–guest interactions and the virtual machine attack surf
 | Shared clipboard | Disabled (operator confirmed) | Limit host–guest data exchange |
 | Drag and drop | Disabled (operator confirmed) | Limit file transfers |
 | Shared folders | None (settings inspected) | Avoid guest access to host files |
-| USB controller | Pending confirmation | Avoid unnecessary physical device access |
-| Remote display | Pending final verification | Avoid unnecessary remote access |
+| USB controller | Disabled (screenshot verified) | Avoid unnecessary physical device access |
+| Remote display | Disabled (screenshot verified) | Avoid unnecessary remote access |
 
 ## Procedure
 Inspect General > Features, Shared Folders, USB, and Display > Remote Display. Disable unnecessary integrations. Save settings and recheck before booting.
@@ -19,7 +19,9 @@ Inspect General > Features, Shared Folders, USB, and Display > Remote Display. D
 Apply least privilege and defense in depth. These settings reduce exposure but do not guarantee isolation. Keep VirtualBox and the host updated. Do not publish credentials, raw firewall configuration backups, or identifying screenshots.
 
 ## Validation
-The first three controls have been checked. USB and remote display require final confirmation; runtime security has not been tested.
+All five settings have been reviewed. On 2026-12-16, screenshots of the pfSense-Lab VM showed that both **Enable USB Controller** and **Enable Server** under Remote Display were unchecked.
+
+Before the first boot, save the settings with **OK**, reopen the VM settings and confirm both options are still unchecked. Persistence and runtime isolation remain unverified.
 
 ## Lessons learned
 Network isolation alone is insufficient: host–guest integration features also deserve review.
